@@ -1,0 +1,191 @@
+
+/*1. Taula amb border*/
+.taula-info{
+    border: 1px solid black;  /*Amb una linia i de color negre*/
+    border-radius: 10px;
+    background-color: aliceblue;
+    padding: 10px;
+}
+
+/*2. Cesta de la taula amb border*/
+.taula-info th, 
+.taula-info td{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/*3. Imatges amb border, color gradient i centrar*/
+.border-img{
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 5px;
+    text-align: center; /*Els contiguts d'aquest element es va posar en forma centrar*/
+    background: linear-gradient(to right, #A71FD1, #F255C3); /* els colors es va comencar de forma des de esquerra fins dreta （to right)*/
+    box-shadow: 0px 2px 5px black; /*ombres de les cartes*/
+    width: 300px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.imagen :hover{
+    transform: scale(1.1);  /*Posar gran els imatges*/
+    transition: transform 0.3s ease; /*animació pel transició 0.3s amb la velocitat ease*/
+}
+
+/*4. forma del contenidor de les cartes*/
+.forma-continguts{
+    display: flex; /* Ordenar els elements de manera flexible */
+    flex-wrap: wrap; /* saltar de linia automaticament horizontal amb navegador*/
+    justify-content: center; /* Centrar els elements horizontalment*/
+    gap: 20px; /* Distancies entre cada element automaticament*/
+}
+
+/* Estructura de detalles */
+.detalls{
+    display: flex;
+    flex-direction: column; /* saltar de linia automaticament vertical amb navegador*/
+    align-items: center; /* Centrar els elements en disposicio vertical*/
+    gap: 20px;
+}
+
+.titol{
+    text-align: center;
+    font-size: 50px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 3px; /*espai de lletres*/
+    color: rgb(255, 255, 255);
+}
+
+.fb-titol{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* Icono de volver*/
+.icono-volver{
+    border: 1px solid black;
+    display: inline-block;
+    padding: 10px;
+    background-color: rgb(211, 138, 201);
+    text-align: center;
+    border-radius: 10px;
+}
+
+
+.estructura-total{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: #ff50cb;
+    margin-left: 120px;
+    margin-right: 120px;
+}
+
+.ul-estructura{
+    display: flex;
+    gap: 50px;
+    padding: 20px;
+    margin-top: 23px;
+}
+
+.es-icono-inici{
+    border: 1px solid black;
+    margin: 20px;
+    background-color: #ffb4f9;
+    border-radius: 10px;
+}
+
+.icono-inici{
+    width: 100px;
+    padding: 5px;
+}
+
+.es-inicio-total{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.list{
+    list-style: none;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: #252525;
+}
+
+a, a:visited {
+    color: rgb(255, 255, 255); /* el color el text del enllaç */
+    text-decoration: none; /* eliminar el subrallat*/
+}
+
+body {
+    background-color:#ce79ff
+}
+
+.t-jugador{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.com-hem-fet{
+    border: 1px solid black;
+    padding: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(236, 142, 255);
+}
+
+.es-com {
+    margin-left: 120px;
+    margin-right: 120px;
+}
+
+.contrainer-com{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+.border-com-foto {
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(212, 212, 212);
+}
+
+.contrainer-list-com {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 20px;
+}
+
+.border-back-foto-com {
+    text-align: center;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.es-com-foto {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.con-com-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.list-re{
+    list-style: none;
+}
